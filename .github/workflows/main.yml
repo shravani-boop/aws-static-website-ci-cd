@@ -23,4 +23,4 @@ jobs:
           aws-region: ap-south-1
 
       - name: Deploy to S3
-        run: aws s3 sync . s3://shravani-static-website-2003/
+        run: aws s3 sync . s3://shravani-static-website-2003/ --exclude ".git/*" --exclude ".github/*"
